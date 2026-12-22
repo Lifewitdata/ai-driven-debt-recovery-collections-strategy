@@ -1,0 +1,4 @@
+scenario,customers_contacted,expected_avoided_defaults,gross_benefit_nt_m,contact_cost_nt_m,net_benefit_nt_m
+"Top 3,000 by expected net benefit",3000,148.19189163684624,9.740128131926449,0.80077,8.939358131926449
+"Top 6,000 by expected net benefit",6000,219.75613660702803,11.695892834965989,1.17307,10.52282283496599
+All positive-value (segments 2-6),11688,301.3302396384646,12.91503074210976,1.56615,11.348880742109761

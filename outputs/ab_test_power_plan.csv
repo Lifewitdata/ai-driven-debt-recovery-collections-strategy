@@ -1,0 +1,5 @@
+detectable_reduction,customers_per_arm,total_customers,fits_in_one_eligible_pool
+2% percentage points,9542,19084,No - needs more cycles
+3% percentage points,4226,8452,Yes
+4% percentage points,2368,4736,Yes
+5% percentage points,1509,3018,Yes

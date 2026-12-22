@@ -1,0 +1,7 @@
+model,roc_auc,pr_auc,brier,log_loss,recall_at_top10pct,precision_at_top10pct,recall_at_top20pct,precision_at_top20pct
+Base rate (no model),0.5,0.2212,0.1723,0.5284,0.1145,0.2533,0.2148,0.2375
+Simple rule: months delayed 2+,0.7031,0.4442,0.1633,0.8827,0.2856,0.6317,0.4567,0.505
+Logistic regression (raw),0.7064,0.4919,0.1471,0.472,0.3082,0.6817,0.48,0.5308
+Logistic regression (engineered),0.7652,0.5225,0.1394,0.4425,0.2999,0.6633,0.5004,0.5533
+HistGradientBoosting (engineered),0.7766,0.5566,0.1355,0.4317,0.3105,0.6867,0.5034,0.5567
+RandomForest (engineered),0.7801,0.5621,0.1345,0.4293,0.3157,0.6983,0.5102,0.5642
